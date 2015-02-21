@@ -26,7 +26,7 @@ here are the possible syntaxes
 | `layer(z)`                          | move to next layer at height `z` |
 | `cut()` or `cut(z)`                 | cut next shapes completely out of material or if `z` specified until bit is `z` deep |
 | `go(z)`                             | temporarily go to height `z` to do next commands *(goes all the way up, goes to next cutting place, and then goes down)*, returns to layer height when `returnZ()` called. |
-| `returnZ()                          | return to current layer height. |
+| `returnZ()`                         | return to current layer height. |
 | `hole(x, y, s)`                     | a hole with a secified size at (`x`, `y`) |
 | `patern(name)`                      | defines a new patern, *note: defining a patern does not cut it out. paterns have their own relative x,y, and z every time you execute a patern its x,y, and z are relative to the values you give them, paterns cannot be named any of the reserved names AKA any of these commands, names cannot have spaces and they are called by using `name(x, y, z)` where name is the name you gave it. the parn is everything between `patern('name')` and `endPatern()`. ~~See the patern tutorial~~ *(when I make it)* |
 | `endPatern()`                       | ends patern definition |
